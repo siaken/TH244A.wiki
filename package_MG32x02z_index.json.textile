@@ -1,5 +1,5 @@
 {
-    "packages": [
+      "packages": [
       {
         "websiteURL": "http://www.megawin.com.tw/",
         "name": "megawin",
