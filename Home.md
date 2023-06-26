@@ -1,1 +1,1 @@
-Welcome to the TH244A wiki!
+https://raw.githubusercontent.com/siaken/TH244A/main/package_MG32x02z_index.json
